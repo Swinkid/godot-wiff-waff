@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b3rv5fbosq51p"]
+
+[ext_resource type="Script" uid="uid://dwx2pumr5fxl4" path="res://scenes/hud/Score.cs" id="2_g5nnr"]
+
+[node name="PlayerOneScore" type="Label" unique_id=668575967]
+offset_left = -2.0
+offset_right = 43.0
+offset_bottom = 78.0
+theme_override_font_sizes/font_size = 64
+text = "0"
+script = ExtResource("2_g5nnr")

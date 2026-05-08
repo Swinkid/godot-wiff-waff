@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+wiffwaff.console.exe
+wiffwaff.exe
+wiffwaff.pck
+wiffwaff.zip
+.vscode/
+addons
+data_pong_windows_x86_64

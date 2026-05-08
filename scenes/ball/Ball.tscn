@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bxevymji3t5c0"]
+
+[ext_resource type="Script" uid="uid://sdvoyr00xroe" path="res://scenes/ball/Ball.cs" id="1_lww6v"]
+[ext_resource type="Texture2D" uid="uid://c0yupiluhgnhj" path="res://art/Ball.png" id="2_3tj6u"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lww6v"]
+radius = 15.0
+
+[node name="Ball" type="CharacterBody2D" unique_id=952189953]
+script = ExtResource("1_lww6v")
+Speed = 450
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1563884274]
+texture = ExtResource("2_3tj6u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=641314826]
+shape = SubResource("CircleShape2D_lww6v")
+
+[node name="BallSpeedTimer" type="Timer" parent="." unique_id=1935708237]
+wait_time = 5.0
+autostart = true
+
+[connection signal="timeout" from="BallSpeedTimer" to="." method="IncreaseSpeed"]

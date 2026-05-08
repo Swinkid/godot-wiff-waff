@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dv1uuf8ekm2l5"]
+
+[ext_resource type="Texture2D" uid="uid://b8fxkno428ad8" path="res://art/Board.png" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://cv6r2wbfv4e8f" path="res://scenes/paddle/paddle.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://bxevymji3t5c0" path="res://scenes/ball/Ball.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cvqtnfdoucc6s" path="res://scenes/hud/Hud.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://bt2clh1dvwmo" path="res://scenes/walls.tscn" id="5_lquwl"]
+
+[node name="Node" type="Node" unique_id=1405331682]
+
+[node name="Board" type="Sprite2D" parent="." unique_id=1129147714]
+position = Vector2(577.70435, 326)
+scale = Vector2(1.4406593, 1.4505495)
+texture = ExtResource("1_0xm2m")
+
+[node name="PlayerTwo" parent="." unique_id=2118505231 instance=ExtResource("1_ig7tw")]
+position = Vector2(1093, 316)
+PlayerType = 2
+
+[node name="PlayerOne" parent="." unique_id=616372410 instance=ExtResource("1_ig7tw")]
+position = Vector2(46, 303)
+PlayerType = 1
+
+[node name="Ball" parent="." unique_id=1037383869 instance=ExtResource("3_h2yge")]
+position = Vector2(566, 321)
+
+[node name="Hud" parent="." unique_id=1882391294 instance=ExtResource("4_1bvp3")]
+
+[node name="Walls" parent="." unique_id=139650631 instance=ExtResource("5_lquwl")]
+position = Vector2(1, 0)

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cv6r2wbfv4e8f"]
+
+[ext_resource type="Script" uid="uid://djfqni3dbulyx" path="res://scenes/paddle/Paddle.cs" id="1_tbytw"]
+[ext_resource type="Texture2D" uid="uid://cae7emacilc26" path="res://art/Computer.png" id="2_r112f"]
+[ext_resource type="Texture2D" uid="uid://duekjx77tflh3" path="res://art/Player.png" id="2_tbytw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2bcmx"]
+size = Vector2(18, 120)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3v6fg"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_r112f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tbytw")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Paddle" type="StaticBody2D" unique_id=1818267270]
+script = ExtResource("1_tbytw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1255021685]
+shape = SubResource("RectangleShape2D_2bcmx")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1872582656]
+sprite_frames = SubResource("SpriteFrames_3v6fg")

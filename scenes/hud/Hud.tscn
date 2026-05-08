@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://cvqtnfdoucc6s"]
+
+[ext_resource type="Script" uid="uid://dx726ypr81mib" path="res://scenes/hud/Hud.cs" id="1_n10im"]
+[ext_resource type="PackedScene" uid="uid://b3rv5fbosq51p" path="res://scenes/hud/Score.tscn" id="2_6quqj"]
+
+[node name="Hud" type="CanvasLayer" unique_id=1882391294]
+script = ExtResource("1_n10im")
+
+[node name="PlayerOneScore" parent="." unique_id=668575967 instance=ExtResource("2_6quqj")]
+
+[node name="PlayerTwoScore" parent="." unique_id=94804831 instance=ExtResource("2_6quqj")]
+offset_left = 1091.0
+offset_top = 2.0
+offset_right = 1136.0
+offset_bottom = 80.0
+
+[node name="VsAI" type="Button" parent="." unique_id=1270381610]
+offset_left = 578.0
+offset_top = 251.0
+offset_right = 838.0
+offset_bottom = 389.0
+text = "vs AI"
+
+[node name="VsPlayer" type="Button" parent="." unique_id=640636524]
+offset_left = 315.0
+offset_top = 251.0
+offset_right = 575.0
+offset_bottom = 389.0
+text = "2 Player"
+
+[node name="Logo" type="Label" parent="." unique_id=162365441]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -118.0
+offset_top = 115.215
+offset_right = 118.0
+offset_bottom = 178.21515
+grow_horizontal = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 45
+text = "WIFF WAFF"
+
+[connection signal="pressed" from="VsAI" to="." method="OnAgainstAIButtonPressed"]
+[connection signal="pressed" from="VsPlayer" to="." method="OnAgainstPlayerButtonPressed"]
